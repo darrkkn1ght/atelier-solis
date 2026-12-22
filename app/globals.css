@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --ground: #f1f0ec;
+  --white: #ffffff;
+  --ink: #171716;
+  --stone: #787772;
+  --hairline: rgba(23, 23, 22, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--ground);
+  color: var(--ink);
+  overflow-x: clip;
+  max-width: 100vw;
+}
+
+body {
+  background-color: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: clip;
+  max-width: 100vw;
+}
+
+.font-arch-display {
+  font-family: var(--font-display), Georgia, serif;
+}
